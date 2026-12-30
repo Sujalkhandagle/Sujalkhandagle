@@ -9,11 +9,11 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science Student
-- 🌱 Currently learning **Spring Boot, React & Microservices**
-- 💻 Passionate about Java Full Stack Development
-- 🚀 Building responsive and scalable web applications
-- 🎯 Goal: Software Engineer at a Product-Based Company
+-  Computer Science Student
+-  Currently learning **Spring Boot, React & Microservices**
+-  Passionate about Java Full Stack Development
+-  Building responsive and scalable web applications
+-  Goal: Software Engineer at a Product-Based Company
 
 ---
 
@@ -58,11 +58,11 @@
 
 ## 🌟 Featured Projects
 
-- 💼 Java Full Stack Web Application
-- 🌐 Personal Portfolio Website
-- 📚 Student Management System
-- 🛒 E-Commerce Website
-- 📝 Task Management System
+- Java Full Stack Web Application
+- Personal Portfolio Website
+- Student Management System
+- E-Commerce Website
+- Task Management System
 
 ---
 
